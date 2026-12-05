@@ -3,7 +3,7 @@
 [![zambo receipts](https://img.shields.io/endpoint?url=https://rambozambodotdev.gitlab.io/aer1-hub/badges/receipts.json)](https://zambo.dev/numbers/)
 [![package downloads](https://img.shields.io/endpoint?url=https://rambozambodotdev.gitlab.io/aer1-hub/badges/downloads.json)](https://zambo.dev/numbers/)
 [![IETF drafts](https://img.shields.io/endpoint?url=https://rambozambodotdev.gitlab.io/aer1-hub/badges/drafts.json)](https://datatracker.ietf.org/doc/draft-zambo-aer1/)
-[![AER-1 corpus](https://img.shields.io/endpoint?url=https://rambozambodotdev.gitlab.io/aer1-hub/badges/corpus.json)](https://zambo.dev/aer1/corpus.json)
+[![AER-1 corpus](https://img.shields.io/endpoint?url=https://rambozambodotdev.gitlab.io/aer1-hub/badges/corpus.json)](https://zambo.dev/aer-1/corpus.json)
 
 Check every Zambo receipt in the work you were handed, from your terminal.
 
@@ -59,5 +59,5 @@ pip install aer1-scan
 npm install aer1-scan
 ```
 
-Add Zambo to your AI in one URL, no key, no account: https://zambo.dev/add/
-Free tier: every tool free once a day, plus 3 continue calls; one free wrap-up handover per day, and pickup is always free. Need more? The $0.99 Day Pass makes it unlimited for 24 hours.
+Add Zambo to your AI in one URL and start the 72-hour free trial, no card, no account: https://zambo.dev/add/
+Free trial: verify an email, receive a private access key, and the 72 hours start after the first successful work tool. Handover pickup is always free, and receipt checking at zambo.dev/verify stays free. After the trial, the $0.99 Day Pass covers 24 hours, and the Zambo Pass is $29 for 30 days, one payment, no auto-renewal.
