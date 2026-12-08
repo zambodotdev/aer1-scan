@@ -53,7 +53,7 @@ Founder: Brennan Zambo (https://zambo.dev/founder/). Support: https://zambo.dev/
 
 ## Where the receipts come from
 
-aer1-scan checks receipts; Zambo mints them. Every tool call at the live endpoint https://zambo.dev/mcp returns an AER-1 receipt, and this scanner is the independent check, downloaded 772 times across PyPI and npm.
+aer1-scan checks receipts; Zambo mints them. Every tool call at the live endpoint https://zambo.dev/mcp returns an AER-1 receipt, and this scanner is the independent check, published on PyPI and npm.
 
 ```bash
 pip install aer1-scan
